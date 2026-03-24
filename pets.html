@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Shop - Pets</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .pet-card {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .pet-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans min-h-screen flex flex-col">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <span class="text-2xl font-bold text-blue-600">🐾 Pet Shop</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-600 font-medium">Home</a>
+                    <a href="pets.html" class="text-blue-600 font-bold">Pets</a>
+                    <a href="services.html" class="text-gray-600 hover:text-blue-600 font-medium">Services</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-600 font-medium">Contact</a>
+                </div>
+                <!-- Mobile Menu Icon (Simple placeholder) -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-gray-600">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="py-12 bg-white border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h1 class="text-4xl font-extrabold text-gray-900 mb-4">Our Pets</h1>
+            <p class="text-lg text-gray-600">Meet our adorable friends looking for a forever home.</p>
+        </div>
+    </header>
+
+    <!-- Pets Grid -->
+    <main class="flex-grow max-w-6xl mx-auto px-4 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Dog Card -->
+            <div class="pet-card bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm">
+                <img src="images/dog.jpg" alt="Dog" class="w-full h-56 object-cover bg-gray-200" onerror="this.src='https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&q=80&w=500'">
+                <div class="p-6">
+                    <h2 class="text-xl font-bold text-gray-900 mb-2">Buddy</h2>
+                    <p class="text-gray-600 leading-relaxed">
+                        A playful Golden Retriever who loves long walks in the park and playing fetch. Very friendly with children and other pets.
+                    </p>
+                    <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded-lg font-semibold hover:bg-blue-700 transition">Adopt Buddy</button>
+                </div>
+            </div>
+
+            <!-- Cat Card -->
+            <div class="pet-card bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm">
+                <img src="images/cat.jpg" alt="Cat" class="w-full h-56 object-cover bg-gray-200" onerror="this.src='https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&q=80&w=500'">
+                <div class="p-6">
+                    <h2 class="text-xl font-bold text-gray-900 mb-2">Luna</h2>
+                    <p class="text-gray-600 leading-relaxed">
+                        A calm and sophisticated Siamese cat. Luna enjoys quiet sunny spots and gentle chin scratches. Perfect for a relaxed household.
+                    </p>
+                    <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded-lg font-semibold hover:bg-blue-700 transition">Adopt Luna</button>
+                </div>
+            </div>
+
+            <!-- Bird Card -->
+            <div class="pet-card bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm">
+                <img src="images/bird.jpg" alt="Bird" class="w-full h-56 object-cover bg-gray-200" onerror="this.src='https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&q=80&w=500'">
+                <div class="p-6">
+                    <h2 class="text-xl font-bold text-gray-900 mb-2">Pip</h2>
+                    <p class="text-gray-600 leading-relaxed">
+                        An energetic and colorful parakeet. Pip is a great singer and can even whistle a few tunes! He's very social and bright.
+                    </p>
+                    <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded-lg font-semibold hover:bg-blue-700 transition">Adopt Pip</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 border-t border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="mb-2 text-white font-medium">Pet Shop - Your Friend's Best Friend</p>
+            <p class="text-sm">© 2026 Pet Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
